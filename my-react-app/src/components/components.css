@@ -1,0 +1,66 @@
+.navbar {
+                    background-color: #02327B;
+                    color: white;
+                    padding: 12px 24px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                }
+                
+                .navbar-left {
+                    display: flex;
+                    align-items: center;
+                    gap: 16px;
+                }
+                
+                .logo-container {
+                    position: relative;
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                }
+                
+                .logo {
+                    color: #ef4444;
+                }
+                
+                .logo-text {
+                    color: white;
+                    font-size: 12px;
+                    font-weight: bold;
+                    position: absolute;
+                    bottom: -4px;
+                    right: 0;
+                }
+                
+                .divider {
+                    padding-left: 12px;
+                }
+                
+                .title {
+                    font-size: 14px;
+                    font-weight: 600;
+                    margin: 0;
+                }
+                
+                .subtitle {
+                    font-size: 12px;
+                    color: #93c5fd;
+                    margin: 2px 0 0 0;
+                }
+                
+                .navbar-right {
+                    text-align: right;
+                }
+                
+                .time-label {
+                    font-size: 12px;
+                    color: #93c5fd;
+                    margin: 0;
+                }
+                
+                .time-display {
+                    font-size: 18px;
+                    font-weight: 600;
+                    margin: 2px 0 0 0;
+                }
